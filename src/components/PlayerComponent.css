@@ -1,0 +1,56 @@
+/* src/components/PlayerComponent.css */
+.player-section {
+  padding: 20px;
+  border-top: 1px solid #ccc;
+  text-align: center;
+}
+
+.player-section.light {
+  background-color: #fff;
+  border-top-color: #ddd;
+}
+
+.player-section.dark {
+  background-color: #444;
+  border-top-color: #555;
+}
+
+.track-info {
+  margin-bottom: 20px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.controls button {
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.volume-control input {
+  width: 100px;
+}
+
+.volume-control input[type="range"] {
+  height: 5px;
+  background: #ddd;
+  border-radius: 5px;
+}
+
+.volume-control input[type="range"]::-webkit-slider-thumb {
+  background: #007bff;
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+}
+
+.player-section.dark .volume-control input[type="range"] {
+  background: #666;
+}
