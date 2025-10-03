@@ -1,11 +1,10 @@
-// src/App.js
+// src/App.jsx
 import React, { useState, useEffect } from "react";
 import Header from "./components/Header";
 import UploadComponent from "./components/UploadComponent";
 import SearchComponent from "./components/SearchComponent";
 import PlaylistComponent from "./components/PlaylistComponent";
 import PlayerComponent from "./components/PlayerComponent";
-import "./App.css";
 
 function App() {
   const [tracks, setTracks] = useState([]); // All uploaded tracks: {id, name, artist, genre, file, url}
@@ -66,9 +65,15 @@ function App() {
   };
 
   return (
-    <div className={`app ${theme}`}>
+    <div
+      className={`min-h-screen transition-colors duration-300 ${
+        theme === "dark"
+          ? "dark bg-gray-900 text-white"
+          : "bg-gray-100 text-gray-900"
+      }`}
+    >
       <Header theme={theme} toggleTheme={toggleTheme} />
-      <div className="main-content">
+      <div className="max-w-4xl mx-auto p-5 space-y-6">
         <UploadComponent tracks={tracks} setTracks={setTracks} />
         <SearchComponent
           searchTerm={searchTerm}
